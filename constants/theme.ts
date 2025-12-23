@@ -5,24 +5,25 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// Skema warna Pink Cantik untuk aplikasi kesehatan
+const tintColorLight = '#F472B6'; // Pink cantik
+const tintColorDark = '#FBCFE8';  // Pink terang untuk dark mode
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
+    text: '#9F1239',           // Text pink gelap
+    background: '#FFF1F2',     // Background pink sangat soft
     tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
+    icon: '#F472B6',
+    tabIconDefault: '#FCE7F3',
     tabIconSelected: tintColorLight,
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
+    text: '#FFFFFF',
+    background: '#831843',     // Background gelap dengan nuansa pink
     tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
+    icon: '#FBCFE8',
+    tabIconDefault: '#EC4899',
     tabIconSelected: tintColorDark,
   },
 };
